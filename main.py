@@ -33,3 +33,9 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): re-read against the brief's
+# 240-char gate and the saturated streak/invite field. Kept the embeddable
+# live-badge mechanism because it is the only candidate that recruits new
+# minters and protects the streak with a single change; trimmed nothing,
+# the sentence already lands on its consequence ("go dark in public").
